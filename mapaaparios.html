@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de Apiários — OBAM</title>
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+<body class="mapa-page">
+
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="index.html" class="logo d-flex align-items-center gap-2">
+      <img src="assets/image/logo-completa.png" alt="OBAM Logo">
+    </a>
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html">Principal</a></li>
+        <li><a href="about.html">Sobre</a></li>
+        <li class="dropdown"><a href="#"><span>Categorias</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li><a href="denuncias.html">Denúncias</a></li>
+            <li><a href="mapaaparios.html" class="active">Mapa de Apiários</a></li>
+            <li><a href="about.html">Quem Somos</a></li>
+            <li><a href="feedbacks.html">Elogios</a></li>
+            <li><a href="apoio.html">Parceiros</a></li>
+            <li class="dropdown"><a href="#"><span>Histórico</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="content-abelhas.html">A importância das abelhas</a></li>
+                <li><a href="content-vidasaude.html">Ciclo de vida e saúde</a></li>
+                <li><a href="content-mortalidade.html">Mortalidade das abelhas</a></li>
+                <li><a href="content-galeria.html">Galeria de fotos</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Apicultura</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="content-historicoeuC.html">Histórico mundial, Brasil e EuC</a></li>
+                <li><a href="content-iniciar.html">Iniciando na apicultura</a></li>
+                <li><a href="content-apiculturaepoli.html">Apicultura e polinização</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Meliponicultura</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="content-historicoeuC.html">Histórico mundial, Brasil e EuC</a></li>
+                <li><a href="content-iniciarmelipo.html">Iniciando na meliponicultura</a></li>
+                <li><a href="content-melipoli.html">Meliponicultura e polinização</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Informações</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="content-infosCEP.html">Municipal</a></li>
+                <li><a href="content-infosCEP.html">Estadual</a></li>
+                <li><a href="content-infosCEP.html">Federal</a></li>
+                <li><a href="content-cadastroADAB.html">Cadastro ADAB</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contatos</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-lg-none bi bi-list"></i>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+
+<div class="page-title">
+  <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-2">
+    <h1>Mapa de Apiários</h1>
+    <nav class="breadcrumbs"><ol>
+      <li><a href="index.html">Início</a></li>
+      <li class="current">Mapa de Apiários</li>
+    </ol></nav>
+  </div>
+</div>
+<section class="section">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-8" data-aos="fade-right">
+        <span class="section-label"><i class="bi bi-geo-alt-fill"></i> Localização</span>
+        <h2 class="section-title mb-3">Apiários Cadastrados</h2>
+        <p class="text-muted mb-4">Mapa interativo com todos os apiários registrados no território de atuação do OBAM.</p>
+        <div class="map-wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d248862!2d-39.01!3d-10.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt!2sbr!4v1" width="100%" height="480" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+      <div class="col-lg-4" data-aos="fade-left">
+        <div class="sidebar-widget mb-4">
+          <h4>Estatísticas</h4>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div style="background:var(--yellow-pale);border-radius:var(--radius-md);padding:16px;text-align:center;">
+              <div style="font-size:1.8rem;font-weight:800;color:var(--black);">+500</div>
+              <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--gray-500);">Apiários</div>
+            </div>
+            <div style="background:var(--yellow-pale);border-radius:var(--radius-md);padding:16px;text-align:center;">
+              <div style="font-size:1.8rem;font-weight:800;color:var(--black);">18</div>
+              <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--gray-500);">Municípios</div>
+            </div>
+            <div style="background:var(--yellow-pale);border-radius:var(--radius-md);padding:16px;text-align:center;">
+              <div style="font-size:1.8rem;font-weight:800;color:var(--black);">+280</div>
+              <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--gray-500);">Apicultores</div>
+            </div>
+            <div style="background:var(--yellow-pale);border-radius:var(--radius-md);padding:16px;text-align:center;">
+              <div style="font-size:1.8rem;font-weight:800;color:var(--black);">Mel+</div>
+              <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--gray-500);">Produção</div>
+            </div>
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <h4>Cadastre seu Apiário</h4>
+          <p style="font-size:.87rem;color:var(--gray-500);margin-bottom:16px;">Apicultor? Registre seu apiário no OBAM e faça parte da rede de monitoramento.</p>
+          <a href="content-cadastroADAB.html" class="btn-primary-y d-block text-center"><i class="bi bi-plus-circle"></i> Cadastrar Apiário</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="footer" class="footer dark-background">
+  <div class="container footer-top">
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center mb-2">
+          <span class="sitename">OBAM</span>
+        </a>
+        <div class="footer-contact">
+          <p>Observatório Baiano de Apicultura e Meliponicultura</p>
+          <p>Instituto Federal da Bahia — Euclides da Cunha</p>
+          <p class="mt-2"><strong>Email:</strong> contato@obam.ifba.edu.br</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.youtube.com/@ObservatorioBaianoApícola_Meli" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61571265248902" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/observatorio.baiano.apic.melip" title="Instagram"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Termos de Uso</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="about.html">Quem Somos</a></li>
+          <li><a href="apoio.html">Parceiros</a></li>
+          <li><a href="feedbacks.html">Elogios</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Conteúdo</h4>
+        <ul>
+          <li><a href="content-abelhas.html">Abelhas</a></li>
+          <li><a href="content-iniciar.html">Apicultura</a></li>
+          <li><a href="content-galeria.html">Galeria</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Participar</h4>
+        <ul>
+          <li><a href="denuncias.html">Denúncias</a></li>
+          <li><a href="feedbacks.html">Deixar Feedback</a></li>
+          <li><a href="contact.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container copyright text-center">
+    <p>© <span>Copyright</span> <strong class="px-1 sitename">OBAM</strong> <span>Todos os direitos reservados</span></p>
+    <div class="credits">IFBA — Euclides da Cunha · Bahia · Brasil</div>
+  </div>
+</footer>
+<a href="#" id="scroll-top" class="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
+<div id="preloader"></div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
